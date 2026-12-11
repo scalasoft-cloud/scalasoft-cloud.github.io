@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>scalasoft — slow is smooth, smooth is fast</title>
+<meta name="description" content="Open tools and playbooks for software teams: flow, people, and AI without fear.">
+<link rel="icon" href="avatar.svg" type="image/svg+xml">
+<meta property="og:title" content="scalasoft — slow is smooth, smooth is fast">
+<meta property="og:description" content="Open tools and playbooks for software teams: flow, people, and AI without fear.">
+<meta property="og:image" content="https://scalasoft.cloud/avatar.png">
+<style>
+  :root {
+    --navy: #0f2b46; --deep: #145c6b; --teal: #7fe0d0; --mint: #c8f3ea; --amber: #ffb86b;
+    --ink: #1b2a38; --muted: #5a6b7a; --paper: #fbfcfc; --line: #e3eaee;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 17px/1.65 system-ui, -apple-system, "Segoe UI", sans-serif; color: var(--ink); background: var(--paper); }
+  header { background: linear-gradient(135deg, var(--navy), var(--deep)); color: #fff; padding: 72px 24px 64px; }
+  .wrap { max-width: 760px; margin: 0 auto; }
+  header .wrap { display: flex; gap: 28px; align-items: center; }
+  header img { width: 96px; height: 96px; border-radius: 22px; flex: none; box-shadow: 0 8px 30px rgb(0 0 0 / .25); }
+  header h1 { margin: 0; font-size: clamp(30px, 5vw, 44px); line-height: 1.1; letter-spacing: -.02em; }
+  header p { margin: 8px 0 0; color: var(--mint); font-size: 20px; }
+  main { padding: 48px 24px 24px; }
+  main h2 { font-size: 26px; margin: 48px 0 12px; letter-spacing: -.01em; }
+  main h2:first-child { margin-top: 0; }
+  main h3 { font-size: 20px; margin: 28px 0 4px; padding-left: 14px; border-left: 5px solid var(--teal); }
+  main h3:nth-of-type(2) { border-color: var(--mint); }
+  main h3:nth-of-type(3) { border-color: var(--amber); }
+  main h3 + p { margin-top: 4px; color: var(--muted); }
+  a { color: var(--deep); text-underline-offset: 3px; }
+  a:hover { color: var(--navy); }
+  table { width: 100%; border-collapse: collapse; margin: 12px 0; font-size: 16px; }
+  th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  td:first-child { white-space: nowrap; }
+  th { font-size: 13px; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); }
+  footer { padding: 32px 24px 56px; color: var(--muted); font-size: 15px; }
+  footer .wrap { border-top: 1px solid var(--line); padding-top: 20px; }
+  @media (max-width: 560px) {
+    header .wrap { flex-direction: column; align-items: flex-start; }
+    header img { width: 72px; height: 72px; }
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --ink: #e6eef2; --muted: #9db0bd; --paper: #0b1e30; --line: #1f3a52; }
+    a { color: var(--teal); } a:hover { color: var(--mint); }
+  }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <img src="avatar.svg" alt="Three waves: flow, people, AI without fear">
+    <div>
+      <h1>scalasoft</h1>
+      <p>slow is smooth, smooth is fast</p>
+    </div>
+  </div>
+</header>
+<main><div class="wrap">
+{{CONTENT}}
+</div></main>
+<footer><div class="wrap">
+  All tools and playbooks are open source on <a href="https://github.com/scalasoft-cloud">GitHub</a>.
+</div></footer>
+</body>
+</html>
