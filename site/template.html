@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>scalasoft — slow is smooth, smooth is fast</title>
-<meta name="description" content="Open tools and playbooks for software teams: flow, people, and AI without fear.">
-<link rel="icon" href="avatar.svg" type="image/svg+xml">
-<meta property="og:title" content="scalasoft — slow is smooth, smooth is fast">
-<meta property="og:description" content="Open tools and playbooks for software teams: flow, people, and AI without fear.">
+<title>{{TITLE}}</title>
+<meta name="description" content="{{DESCRIPTION}}">
+<link rel="icon" href="{{ROOT}}avatar.svg" type="image/svg+xml">
+<meta property="og:title" content="{{TITLE}}">
+<meta property="og:description" content="{{DESCRIPTION}}">
 <meta property="og:image" content="https://scalasoft.cloud/avatar.png">
 <style>
   :root {
@@ -35,6 +35,14 @@
   th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--line); vertical-align: top; }
   td:first-child { white-space: nowrap; }
   th { font-size: 13px; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); }
+  .posts { list-style: none; padding: 0; }
+  .posts li { margin: 0 0 18px; }
+  .posts time, .meta { color: var(--muted); font-size: 15px; }
+  .posts span { color: var(--muted); }
+  article h1 { font-size: clamp(28px, 4vw, 38px); line-height: 1.2; margin: 8px 0 24px; }
+  article img { max-width: 100%; border-radius: 10px; border: 1px solid var(--line); }
+  article pre { overflow-x: auto; background: #0f2b46; color: #e6eef2; padding: 14px; border-radius: 8px; font-size: 14px; }
+  .todo { background: #fff3e0; color: #7a4a00; padding: 2px 6px; border-radius: 4px; }
   footer { padding: 32px 24px 56px; color: var(--muted); font-size: 15px; }
   footer .wrap { border-top: 1px solid var(--line); padding-top: 20px; }
   @media (max-width: 560px) {
@@ -50,7 +58,7 @@
 <body>
 <header>
   <div class="wrap">
-    <img src="avatar.svg" alt="Three waves: flow, people, AI without fear">
+    <a href="{{ROOT}}"><img src="{{ROOT}}avatar.svg" alt="scalasoft home: three waves for flow, people, AI without fear"></a>
     <div>
       <h1>scalasoft</h1>
       <p>slow is smooth, smooth is fast</p>
